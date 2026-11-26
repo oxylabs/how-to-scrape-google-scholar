@@ -1,6 +1,6 @@
 # How to Scrape Google Scholar
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-scholar/blob/main/9-How-to-scrape-Google-Scholar.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=how-to-scrape-google-scholar-github&transaction_id=102c8d36f7f0d0e5797b8f26152160)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-scholar/blob/main/9-How-to-scrape-Google-Scholar.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,11 +10,11 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-[Google Scholar](https://scholar.google.com/) is now a **dedicated source with a dedicated parser** in Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web). Set `source` to `google_scholar` and `parse` to `true`, and you'll get structured JSON with articles, authors, citation counts, publication info, related searches, and direct links to available PDF documents – no HTML parsing required.
+[Google Scholar](https://scholar.google.com/) is now a **dedicated source with a dedicated parser** in Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Set `source` to `google_scholar` and `parse` to `true`, and you'll get structured JSON with articles, authors, citation counts, publication info, related searches, and direct links to available PDF documents – no HTML parsing required.
 
 You can get a **1-week free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/).
 
-For a detailed walkthrough with explanations and visuals, check our [blog post](https://oxylabs.io/blog/how-to-scrape-google-scholar). Also, do not hesitate to check this [Best SERP APIs](https://medium.com/@oxylabs.io/the-10-best-serp-apis-in-2025-22bf7f91f8f0) list.
+For a detailed walkthrough with explanations and visuals, check our [blog post](https://oxylabs.io/blog/how-to-scrape-google-scholar?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Also, do not hesitate to check this [Best SERP APIs](https://medium.com/@oxylabs.io/the-10-best-serp-apis-in-2025-22bf7f91f8f0) list.
 
 ## What's new
 
