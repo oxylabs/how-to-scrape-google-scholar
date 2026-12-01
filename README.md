@@ -12,7 +12,7 @@
 
 [Google Scholar](https://scholar.google.com/) is now a **dedicated source with a dedicated parser** in Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Set `source` to `google_scholar` and `parse` to `true`, and you'll get structured JSON with articles, authors, citation counts, publication info, related searches, and direct links to available PDF documents – no HTML parsing required.
 
-You can get a **1-week free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/).
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 For a detailed walkthrough with explanations and visuals, check our [blog post](https://oxylabs.io/blog/how-to-scrape-google-scholar?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Also, do not hesitate to check this [Best SERP APIs](https://medium.com/@oxylabs.io/the-10-best-serp-apis-in-2025-22bf7f91f8f0) list.
 
