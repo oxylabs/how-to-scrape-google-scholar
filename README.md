@@ -1,6 +1,6 @@
 # How to Scrape Google Scholar
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-scholar/blob/main/9-How-to-scrape-Google-Scholar.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-scholar/blob/main/9-How-to-scrape-Google-Scholar.png)](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-[Google Scholar](https://scholar.google.com/) is now a **dedicated source with a dedicated parser** in Oxylabs [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Set `source` to `google_scholar` and `parse` to `true`, and you'll get structured JSON with articles, authors, citation counts, publication info, related searches, and direct links to available PDF documents – no HTML parsing required.
+[Google Scholar](https://scholar.google.com/) is now a **dedicated source with a dedicated parser** in Oxylabs [Web Scraper API](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-scholar&groupid=877). Set `source` to `google_scholar` and `parse` to `true`, and you'll get structured JSON with articles, authors, citation counts, publication info, related searches, and direct links to available PDF documents – no HTML parsing required.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
